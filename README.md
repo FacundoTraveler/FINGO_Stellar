@@ -1,2 +1,20 @@
-# FINGO_Stellar
-It´s an AI-governed Decentralized Application (DApp) designed to revolutionize philanthropic trust. Our vision is to create a "banking clockwork" on the blockchain, providing real-time, immutable accounting of every USDC donation from donor to NGO expenditure. The core objective is to combat donor distrust.
+# Base44 App
+
+
+This app was created automatically by Base44.
+It's a Vite+React app that communicates with the Base44 API.
+
+## Running the app
+
+```bash
+npm install
+npm run dev
+```
+
+## Building the app
+
+```bash
+npm run build
+```
+
+For more information and support, please contact Base44 support at app@base44.com.
